@@ -11,7 +11,7 @@ We saw that Emscripten uses WASI APIs as much as possible to avoid unnecessary A
 ###  [Necessary API differences](https://v8.dev/blog/emscripten-standalone-wasm#necessary-api-differences)
 
 
-["Cannot set timing mode for main loop" & "You should use 0 for the frame rate in emscripten_set_main_loop"
+# ISSUE ["Cannot set timing mode for main loop" & "You should use 0 for the frame rate in emscripten_set_main_loop"
  #7100](https://github.com/emscripten-core/emscripten/issues/7100)
 
 # probably FIX 
