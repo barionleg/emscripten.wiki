@@ -16,7 +16,7 @@ We saw that Emscripten uses WASI APIs as much as possible to avoid unnecessary A
 
 # probably FIX 
 
-tested [here](https://github.com/barionleg/TimedPetriNetEditor/TimedPetriNetEditor.js)
+tested [here](https://github.com/barionleg/TimedPetriNetEditor/blob/master/TimedPetriNetEditor.js)
 
 
 
